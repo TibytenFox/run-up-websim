@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10151d">
+  <link rel="icon" href="data:,">
+  <title>Разбег</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+  <script type="module" src="game.js"></script>
+</head>
+<body>
+  <main class="stage" aria-label="Платформер Разбег">
+    <canvas id="game" width="960" height="540" aria-label="Игровое поле. A или стрелка влево — двигаться влево, D или вправо — вправо, пробел — прыжок и отталкивание от стены, Shift — тормоз, S или стрелка вниз — спуск сквозь решётку, R — перезапуск комнаты."></canvas>
+    <div class="hud" aria-live="polite">
+      <div class="room-info" id="room-title"><span class="chapter">ГЛАВА 01</span><span id="room-name">Короткий разбег</span></div>
+    </div>
+    <div class="menu-screen" id="menu-screen" hidden aria-live="polite">
+      <section class="menu-panel" id="main-panel" hidden>
+        <div class="menu-brand"><span class="brand-kicker">ГЛАВА 01</span><h1>РАЗБЕГ</h1></div>
+        <div class="menu-list" id="main-items"></div>
+        <div class="menu-footer">W / S или ↑ / ↓ &nbsp;·&nbsp; ENTER</div>
+      </section>
+      <section class="menu-panel chapter-panel" id="chapters-panel" hidden>
+        <h2>ВЫБОР ГЛАВЫ</h2>
+        <div class="chapter-scroll-shell">
+          <div class="chapter-scroll" id="chapter-scroll" tabindex="0" aria-label="Список глав">
+            <div class="chapter-cards" id="chapter-cards"></div>
+          </div>
+          <div class="chapter-scrollbar" id="chapter-scrollbar" role="scrollbar" aria-label="Прокрутка глав" aria-controls="chapter-scroll" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden>
+            <div class="chapter-scroll-thumb" id="chapter-scroll-thumb"></div>
+          </div>
+        </div>
+        <div class="menu-list chapter-back-list" id="chapter-items"></div>
+        <div class="menu-footer">↑ / ↓ · ENTER · ESC</div>
+      </section>
+      <section class="menu-panel" id="chapter-actions-panel" hidden>
+        <h2>ГЛАВА 01</h2><p class="menu-subtitle">Тюремный комплекс</p>
+        <div class="menu-list" id="chapter-action-items"></div>
+        <div class="menu-footer">ENTER &nbsp;·&nbsp; ESC</div>
+      </section>
+      <section class="menu-panel" id="controls-panel" hidden>
+        <h2>УПРАВЛЕНИЕ</h2>
+        <div class="controls-grid"><span>Движение</span><kbd>A / D</kbd><span>Движение</span><kbd>← / →</kbd><span>Прыжок / от стены</span><kbd>SPACE</kbd><span>Тормоз / хват у стены</span><kbd>SHIFT</kbd><span>Карабкаться</span><kbd>W / S</kbd><span>Крюк / отцепить</span><kbd>ЛКМ / ПКМ</kbd><span>Спуск сквозь решётку</span><kbd>S / ↓</kbd><span>Перезапуск комнаты</span><kbd>R</kbd><span>Пауза / назад</span><kbd>ESC</kbd></div>
+        <div class="menu-list" id="controls-items"></div>
+      </section>
+      <section class="menu-panel" id="pause-panel" hidden>
+        <h2>ПАУЗА</h2><div class="menu-list" id="pause-items"></div><div class="menu-footer">ИГРА ПРИОСТАНОВЛЕНА</div>
+      </section>
+      <section class="menu-panel confirm-panel" id="confirm-panel" hidden>
+        <h2 id="confirm-title">Выйти из главы?</h2>
+        <p id="confirm-copy"></p>
+        <div class="menu-list" id="confirm-items"></div>
+      </section>
+      <section class="menu-panel" id="complete-panel" hidden>
+        <div class="menu-brand"><span class="brand-kicker">ГЛАВА ПРОЙДЕНА</span><h2>ПОБЕГ!</h2></div>
+        <div class="complete-time" id="complete-time"></div>
+        <p class="complete-teaser" id="complete-teaser" hidden>Впереди — финальная глава</p>
+        <div class="menu-list" id="complete-items"></div>
+      </section>
+      <section class="menu-panel credits-panel" id="credits-panel" hidden aria-live="polite">
+        <h2 class="credits-title">Побег удался. Поздравляем, ты прошёл игру!</h2>
+        <div class="menu-list" id="credits-items"></div>
+      </section>
+    </div>
+    <div class="hint" id="hint" aria-live="polite"></div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </main>
+</body>
+</html>

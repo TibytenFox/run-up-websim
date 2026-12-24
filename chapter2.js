@@ -1,0 +1,9 @@
+// Chapter two: technical shafts. Coordinates use the shared 320x180 art grid.
+export const CHAPTER_TWO = [
+  {name:'Шахта',width:360,start:[28,145],exit:{x:332,dir:1},platforms:[[0,158,145],[154,360,76],[72,105,123,'grid']],walls:[{x:164,top:76,bottom:145}],signals:[72,164,215,330]},
+  {name:'Перехват',width:490,start:[28,145],exit:{x:462,dir:1},platforms:[[0,120,145],[118,220,84],[216,320,61],[314,490,39],[82,112,118,'grid']],walls:[{x:128,top:84,bottom:145},{x:226,top:61,bottom:84},{x:324,top:39,bottom:61}],signals:[78,128,210,226,310,324,420,460]},
+  {name:'Первый зацеп',width:390,start:[28,145],exit:{x:360,dir:1},platforms:[[0,115,145],[246,390,120],[58,93,123,'grid']],anchors:[[132,58]],signals:[70,154,246,355]},
+  {name:'Разгон',width:590,start:[28,145],exit:{x:560,dir:1},platforms:[[0,220,145],[350,408,112],[416,590,60],[78,116,123,'grid']],walls:[{x:426,top:60,bottom:112}],anchors:[[262,49],[438,38]],signals:[72,150,260,350,426,480,555]},
+  {name:'Выход из шахты',width:980,start:[28,145],exit:{x:950,dir:1},platforms:[[0,170,145],[167,300,114],[340,480,145],[478,620,118],[660,980,97],[584,650,112,'grid']],walls:[{x:177,top:114,bottom:145},{x:488,top:118,bottom:145},{x:670,top:97,bottom:145}],anchors:[[384,48],[645,36],[835,31]],checkpoint:580,signals:[70,170,214,300,340,480,520,580,670,714,835,945]},
+  {name:'Подъём из шахты',width:520,start:[28,97],exit:{x:500,dir:1},vertical:true,outroStartY:0,outroEndY:-150,platforms:[[0,82,97],[70,150,28],[120,172,112],[190,280,112],[410,445,160],[410,480,50],[410,480,-50],[430,520,-150]],walls:[{x:82,top:28,bottom:97},{x:160,top:-45,bottom:92},{x:180,top:100,bottom:112},{x:390,w:16,top:-90,bottom:125},{x:460,top:50,bottom:160},{x:460,top:-50,bottom:50},{x:460,top:-150,bottom:-50}],anchors:[[330,-35]],checkpoint:235,checkpointY:112,signals:[]}
+];
